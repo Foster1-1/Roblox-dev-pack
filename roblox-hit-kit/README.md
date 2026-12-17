@@ -59,10 +59,10 @@ Skills hand off to each other ("Next: …"), so a session flows from research to
 
 ## Install
 
-**From GitHub** (replace `<owner>` with the account hosting this repo):
+**From GitHub**:
 
 ```bash
-claude plugin marketplace add <owner>/roblox-hit-kit
+claude plugin marketplace add Foster1-1/roblox-hit-kit
 claude plugin install roblox-hit-kit@roblox-hit-kit
 ```
 
