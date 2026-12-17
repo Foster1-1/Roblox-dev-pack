@@ -1,0 +1,99 @@
+{
+  "players": 300,
+  "hours": 8,
+  "minutes_per_day": 20,
+  "loop": {
+    "seconds": [
+      30,
+      40,
+      45,
+      50
+    ],
+    "income": 30,
+    "spread": 0.25,
+    "fail_chance": 0.2,
+    "fail_income": 0.3
+  },
+  "upgrades": [
+    {
+      "name": "Grip I",
+      "cost": 30,
+      "mult": 1.25
+    },
+    {
+      "name": "Boots I",
+      "cost": 80,
+      "mult": 1.2
+    },
+    {
+      "name": "Grip II",
+      "cost": 200,
+      "mult": 1.25
+    },
+    {
+      "name": "Boots II",
+      "cost": 400,
+      "mult": 1.2
+    },
+    {
+      "name": "Helper",
+      "cost": 1200,
+      "mult": 1.4
+    },
+    {
+      "name": "Grip III",
+      "cost": 3000,
+      "mult": 1.25
+    },
+    {
+      "name": "Boots III",
+      "cost": 7000,
+      "mult": 1.2
+    },
+    {
+      "name": "Second bay",
+      "cost": 16000,
+      "mult": 1.5
+    }
+  ],
+  "milestones": [
+    {
+      "name": "Rank 2",
+      "earned": 300
+    },
+    {
+      "name": "Rank 3",
+      "earned": 2500
+    },
+    {
+      "name": "Rank 4",
+      "earned": 12000
+    },
+    {
+      "name": "Rank 5",
+      "earned": 50000
+    },
+    {
+      "name": "Long goal",
+      "earned": 70000
+    }
+  ],
+  "targets": [
+    {
+      "upgrades": 1,
+      "by_min": 2
+    },
+    {
+      "upgrades": 4,
+      "by_min": 15
+    },
+    {
+      "milestone": "Rank 2",
+      "by_min": 10
+    },
+    {
+      "milestone": "Long goal",
+      "by_min": 450
+    }
+  ]
+}

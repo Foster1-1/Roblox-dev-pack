@@ -1,0 +1,11 @@
+[package]
+name = "your-scope/my-game"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+# Copy each line from the package's page on wally.run, e.g.
+# Name = "scope/package@x.y.z"
+# After the first `wally install`, add this under ReplicatedStorage in default.project.json:
+#   "Packages": { "$path": "Packages" }

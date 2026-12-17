@@ -1,0 +1,10 @@
+# Toolchain pinned per project. `rokit install` installs these.
+# Add the rest with `rokit add <author>/<tool>`, which pins the latest release:
+#   rokit add UpliftGames/wally
+#   rokit add Kampfkarren/selene
+#   rokit add JohnnyMorganz/StyLua
+#   rokit add lune-org/lune
+# Check each pinned version against the tool's releases page; don't copy versions from memory.
+
+[tools]
+rojo = "rojo-rbx/rojo@7.7.1"
